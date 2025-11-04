@@ -1,0 +1,22 @@
+DATA FILTERING REPORT TASK 2.1
+======================================================================
+
+ORIGINAL DATASET:
+----------------------------------------------------------------------
+Total trains: 11113
+
+FILTER RESULTS:
+----------------------------------------------------------------------
+1. Saturday trains: 1441 trains
+   File: outputs/saturday_trains.csv
+
+2. Trains from MADGOAN JN.: 16 trains
+   File: outputs/trains_from_selected_station.csv
+
+3. Trains to CST-MUMBAI: 514 trains
+   File: outputs/trains_to_destination.csv
+
+4. Weekday trains (Mon-Fri): 7087 trains (63.77%)
+   File: outputs/weekday_trains.csv
+
+FILTERING COMPLETED SUCCESSFULLY

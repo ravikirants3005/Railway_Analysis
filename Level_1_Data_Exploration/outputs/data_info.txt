@@ -1,0 +1,83 @@
+======================================================================
+DATA EXPLORATION REPORT - TASK 1.1
+======================================================================
+
+DATASET OVERVIEW:
+----------------------------------------------------------------------
+Dataset Shape: (11113, 5)
+Total Rows: 11113
+Total Columns: 5
+
+
+COLUMN INFORMATION:
+----------------------------------------------------------------------
+Train_No                     int64
+Train_Name                  object
+Source_Station_Name         object
+Destination_Station_Name    object
+days                        object
+dtype: object
+
+
+MISSING VALUES ANALYSIS:
+----------------------------------------------------------------------
+Train_No                    0
+Train_Name                  0
+Source_Station_Name         0
+Destination_Station_Name    0
+days                        0
+dtype: int64
+
+Total Missing Values: 0
+
+
+DESCRIPTIVE STATISTICS:
+----------------------------------------------------------------------
+           Train_No
+count  11113.000000
+mean   49190.570413
+std    28515.986645
+min      107.000000
+25%    22607.000000
+50%    47174.000000
+75%    68012.000000
+max    99908.000000
+
+
+FIRST 10 ROWS:
+----------------------------------------------------------------------
+   Train_No    Train_Name           Source_Station_Name            Destination_Station_Name       days
+0       107  SWV-MAO-VLNK               SAWANTWADI ROAD                         MADGOAN JN.   Saturday
+1       108  VLNK-MAO-SWV                   MADGOAN JN.                     SAWANTWADI ROAD     Friday
+2       128  MAO-KOP SPEC                   MADGOAN JN.  CHHATRAPATI SHAHU MAHARAJ TERMINUS     Friday
+3       290  PALACE ON WH             DELHI-SAFDAR JANG                   DELHI-SAFDAR JANG  Wednesday
+4       401  BSB BHARATDA                    AURANGABAD                        VARANASI JN.   Saturday
+5       421  LKO-SVDK FTR                   LUCKNOW JN.        SHRI MATA VAISHNO DEVI KATRA    Tuesday
+6       422  SVDK-LKO FTR  SHRI MATA VAISHNO DEVI KATRA                         LUCKNOW JN.     Monday
+7       477  FTR TRAIN NO                         SIRSA                               SIRSA     Sunday
+8       502  RJPB-UMB FTR        RAJENDRANAGAR TERMINAL                     AMBALA CANTT JN     Monday
+9       504  PNBE-BTI FTR                     PATNA JN.                         BATHINDA JN  Wednesday
+
+
+LAST 10 ROWS:
+----------------------------------------------------------------------
+       Train_No    Train_Name Source_Station_Name Destination_Station_Name       days
+11103     99835  LNL-PUNE EMU             LONAVLA                 PUNE JN.    Tuesday
+11104     99836  PUNE-TGN EMU            PUNE JN.                  LONAVLA   Saturday
+11105     99901  TGN-PUNE EMU            TALEGAON                 PUNE JN.    Tuesday
+11106     99902  PUNE-TGN EMU            PUNE JN.                 TALEGAON     Sunday
+11107     99903  TGN-PUNE EMU            TALEGAON                 PUNE JN.  Wednesday
+11108     99904  PUNE-TGN EMU            PUNE JN.                 TALEGAON    Tuesday
+11109     99905           EMU            TALEGAON             SHIVAJINAGAR     Monday
+11110     99906           EMU            PUNE JN.                 TALEGAON  Wednesday
+11111     99907           EMU            TALEGAON                 PUNE JN.   Thursday
+11112     99908           EMU            PUNE JN.                 TALEGAON     Sunday
+
+
+UNIQUE VALUES COUNT:
+----------------------------------------------------------------------
+Train_No: 11113 unique values
+Train_Name: 7580 unique values
+Source_Station_Name: 921 unique values
+Destination_Station_Name: 924 unique values
+days: 14 unique values

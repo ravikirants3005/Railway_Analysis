@@ -1,0 +1,52 @@
+GROUPING AND AGGREGATION REPORT TASK 2.2
+======================================================================
+
+AGGREGATION RESULTS:
+----------------------------------------------------------------------
+
+1. UNIQUE STATIONS:
+   Source stations: 921
+   Destination stations: 924
+
+2. AVERAGE STATISTICS:
+   Avg trains per source: 12.07
+   Avg trains per destination: 12.03
+   Avg trains per day: 1587.57
+
+3. TOP 5 SOURCE STATIONS:
+   1. CST-MUMBAI: 513 trains
+   2. SEALDAH: 372 trains
+   3. CHENNAI BEACH: 339 trains
+   4. HOWRAH JN.: 338 trains
+   5. KALYAN JN: 285 trains
+
+4. TOP 5 DESTINATION STATIONS:
+   1. CST-MUMBAI: 514 trains
+   2. SEALDAH: 373 trains
+   3. CHENNAI BEACH: 342 trains
+   4. HOWRAH JN.: 337 trains
+   5. KALYAN JN: 284 trains
+
+5. DAILY DISTRIBUTION:
+   Monday: 1342 trains
+   Tuesday: 1454 trains
+   Wednesday: 1448 trains
+   Thursday: 1372 trains
+   Friday: 1471 trains
+   Saturday: 1441 trains
+   Sunday: 1432 trains
+
+6. TOP 5 BUSIEST ROUTES:
+   1. TAMBARAM TO CHENNAI BEACH: 137 trains
+   2. CHENNAI BEACH TO TAMBARAM: 137 trains
+   3. CST-MUMBAI TO PANVEL: 94 trains
+   4. PANVEL TO CST-MUMBAI: 93 trains
+   5. RAVLI JN TO CST-MUMBAI: 90 trains
+
+FILES GENERATED:
+----------------------------------------------------------------------
+- outputs/trains_per_source_station.csv
+- outputs/trains_per_destination_station.csv
+- outputs/trains_per_day.csv
+- outputs/busiest_routes.csv
+- outputs/aggregation_report.txt

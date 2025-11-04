@@ -1,0 +1,41 @@
+DATA ENRICHMENT REPORT TASK 2.3
+======================================================================
+
+ORIGINAL DATASET:
+----------------------------------------------------------------------
+Shape: (11113, 5)
+Columns: Train_No, Train_Name, Source_Station_Name, Destination_Station_Name, days
+
+ENRICHED DATASET:
+----------------------------------------------------------------------
+Shape: (11113, 11)
+New Columns Added: 5
+
+NEW COLUMNS ADDED:
+----------------------------------------------------------------------
+1. Day_Category: Weekday or Weekend classification
+   Values: Weekday, Weekend
+   Distribution:
+      - Weekday: 8240 records
+      - Weekend: 2873 records
+
+2. Route_ID: Source to Destination route identifier
+   Total unique routes: 4883
+
+3. Route_Frequency: Number of trains per route
+   Min: 1
+   Max: 137
+   Avg: 17.74
+
+4. Traffic_Intensity: Route traffic classification
+   - Low: 7467 records
+   - High: 2866 records
+   - Medium: 780 records
+
+5. Source_Station_Tier: Station importance classification
+   - Tier3_Regular: 8442 records
+   - Tier1_Major: 1562 records
+   - Tier2_Important: 1109 records
+
+ENRICHMENT COMPLETED SUCCESSFULLY
+Enhanced dataset ready for advanced analysis

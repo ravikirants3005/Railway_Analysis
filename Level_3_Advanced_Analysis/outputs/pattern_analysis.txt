@@ -1,0 +1,50 @@
+PATTERN ANALYSIS REPORT TASK 3.1
+======================================================================
+
+EXECUTIVE SUMMARY:
+----------------------------------------------------------------------
+Total records analyzed: 11113
+
+KEY PATTERNS IDENTIFIED:
+----------------------------------------------------------------------
+
+1. DAILY DISTRIBUTION PATTERN:
+   - Monday: 1342 trains (12.08%)
+   - Tuesday: 1454 trains (13.08%)
+   - Wednesday: 1448 trains (13.03%)
+   - Thursday: 1372 trains (12.35%)
+   - Friday: 1471 trains (13.24%)
+   - Saturday: 1441 trains (12.97%)
+   - Sunday: 1432 trains (12.89%)
+
+2. PEAK DAY: Friday with 1471 trains
+   LOWEST DAY: Monday with 1342 trains
+
+3. TOP 5 SOURCE STATIONS:
+   1. CST-MUMBAI: 513 (4.62%)
+   2. SEALDAH: 372 (3.35%)
+   3. CHENNAI BEACH: 339 (3.05%)
+   4. HOWRAH JN.: 338 (3.04%)
+   5. KALYAN JN: 285 (2.56%)
+
+4. TOP 5 DESTINATION STATIONS:
+   1. CST-MUMBAI: 514 (4.63%)
+   2. SEALDAH: 373 (3.36%)
+   3. CHENNAI BEACH: 342 (3.08%)
+   4. HOWRAH JN.: 337 (3.03%)
+   5. KALYAN JN: 284 (2.56%)
+
+5. BUSIEST ROUTE:
+   TAMBARAM TO CHENNAI BEACH: 137 trains
+
+6. WEEKDAY vs WEEKEND PATTERN:
+   - Weekday: 8240 trains (74.15%)
+   - Weekend: 2873 trains (25.85%)
+
+VISUALIZATIONS GENERATED:
+----------------------------------------------------------------------
+- day_distribution.png
+- top_source_stations.png
+- top_destination_stations.png
+- busiest_routes_pattern.png
+- weekday_weekend_pie.png

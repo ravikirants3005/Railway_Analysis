@@ -1,0 +1,63 @@
+======================================================================
+BASIC STATISTICS REPORT - TASK 1.2
+======================================================================
+
+DATASET OVERVIEW:
+----------------------------------------------------------------------
+Total number of trains: 11113
+Unique source stations: 921
+Unique destination stations: 924
+Total records: 11113
+
+TOP 10 MOST COMMON SOURCE STATIONS:
+----------------------------------------------------------------------
+Source_Station_Name
+CST-MUMBAI       513
+SEALDAH          372
+CHENNAI BEACH    339
+HOWRAH JN.       338
+KALYAN JN        285
+THANE            186
+PANVEL           141
+TAMBARAM         140
+MOOR MARKET      135
+VELACHEERY       115
+
+TOP 10 MOST COMMON DESTINATION STATIONS:
+----------------------------------------------------------------------
+Destination_Station_Name
+CST-MUMBAI       514
+SEALDAH          373
+CHENNAI BEACH    342
+HOWRAH JN.       337
+KALYAN JN        284
+THANE            194
+PANVEL           144
+TAMBARAM         140
+MOOR MARKET      132
+VELACHEERY       118
+
+TRAINS BY DAY OF WEEK:
+----------------------------------------------------------------------
+days
+Friday        1471
+Tuesday       1454
+Wednesday     1448
+Saturday      1441
+Sunday        1432
+Thursday      1372
+Monday        1342
+Fridayd        178
+Tuesdayd       174
+Sundayd        170
+Wednesdayd     164
+Mondayd        161
+Thursdayd      154
+Saturdayd      152
+
+ANALYSIS SUMMARY:
+----------------------------------------------------------------------
+- Busiest Source Station: CST-MUMBAI (513 trains)
+- Busiest Destination Station: CST-MUMBAI (514 trains)
+- Busiest Day: Friday (1471 trains)
+- Least Busy Day: Saturdayd (152 trains)
